@@ -1,0 +1,19 @@
+<beans>
+
+    <bean id="autoTagSuggestionsTableBootstrap"
+          class="com.example.alfresco.autotagsuggestions.bootstrap.AutoTagSuggestionsTableBootstrap"
+          init-method="init">
+        <property name="dataSource" ref="dataSource"/>
+    </bean>
+
+    <bean id="autoTagSuggestionsDao"
+          class="com.example.alfresco.autotagsuggestions.dao.AutoTagSuggestionsDao">
+        <property name="jdbcTemplate" ref="jdbcTemplate"/>
+    </bean>
+
+    <bean id="autoTagSuggestionsService"
+          class="com.example.alfresco.autotagsuggestions.service.AutoTagSuggestionsService">
+        <property name="dao" ref="autoTagSuggestionsDao"/>
+    </bean>
+
+</beans>
