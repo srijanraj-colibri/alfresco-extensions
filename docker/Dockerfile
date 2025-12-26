@@ -10,7 +10,7 @@
 # -------- Stage 1: Build extension --------
 FROM maven:3.9.9-eclipse-temurin-17 AS builder
 WORKDIR /build
-COPY upload-events-extensions /build
+COPY upload-events-extension /build
 RUN mvn clean package -DskipTests
 
 # -------- Stage 2: Alfresco runtime --------
