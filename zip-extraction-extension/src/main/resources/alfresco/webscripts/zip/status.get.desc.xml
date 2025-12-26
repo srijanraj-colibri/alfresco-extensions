@@ -1,0 +1,6 @@
+<webscript>
+    <shortname>ZIP extract status</shortname>
+    <url>/zip/extract/status/{id}</url>
+    <authentication>user</authentication>
+  </webscript>
+  

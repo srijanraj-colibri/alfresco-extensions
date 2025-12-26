@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model name="zip:zipmodel"
+       xmlns="http://www.alfresco.org/model/dictionary/1.0"
+       xmlns:d="http://www.alfresco.org/model/dictionary/1.0">
+
+    <namespaces>
+        <namespace uri="http://example.com/model/zip/1.0" prefix="zip"/>
+        <namespace uri="http://example.com/model/scorm/1.0" prefix="scorm"/>
+    </namespaces>
+
+    <aspects>
+
+        <!-- ZIP extraction status -->
+        <aspect name="zip:extractionStatus">
+            <properties>
+                <property name="zip:status">
+                    <type>d:text</type>
+                </property>
+            </properties>
+        </aspect>
+
+        <!-- SCORM identification -->
+        <aspect name="scorm:package">
+            <properties>
+                <property name="scorm:isScorm">
+                    <type>d:boolean</type>
+                </property>
+
+                <property name="scorm:detectedAt">
+                    <type>d:datetime</type>
+                </property>
+            </properties>
+        </aspect>
+
+    </aspects>
+</model>
