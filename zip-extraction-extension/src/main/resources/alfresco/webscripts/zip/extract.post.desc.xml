@@ -1,0 +1,7 @@
+<webscript>
+    <shortname>ZIP Extract</shortname>
+    <description>Extract ZIP file into destination folder</description>
+    <url>/zip/extract</url>
+    <format default="json"/>
+    <authentication>user</authentication>
+</webscript>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="zipExtractionService"
+          class="com.example.alfresco.zip.service.ZipExtractionService">
+        <property name="nodeService" ref="NodeService"/>
+        <property name="contentService" ref="ContentService"/>
+    </bean>
+
+    <bean id="zipExtractAction"
+          class="com.example.alfresco.zip.action.ZipExtractAction"
+          parent="action-executer">
+        <property name="zipExtractionService" ref="zipExtractionService"/>
+    </bean>
+
+    <bean id="zipExtractPost"
+          class="com.example.alfresco.zip.api.ZipExtractPost">
+        <property name="actionService" ref="ActionService"/>
+    </bean>
+
+</beans>
